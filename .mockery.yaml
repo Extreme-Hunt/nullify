@@ -1,0 +1,6 @@
+disable-version-string: true
+with-expecter: true
+packages:
+  github.com/Extreme-Hunt/nullify/null:
+    config:
+      all: true
