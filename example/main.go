@@ -41,7 +41,11 @@ func init() {
 }
 
 func main() {
-	defer db.Close()
+	defer func() {
+		if err := db.Close(); err != nil {
+			log.Println(err)
+		}
+	}()
 
 	// Example JSON input
 	data := `

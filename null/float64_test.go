@@ -234,6 +234,7 @@ func TestFloat64MarshalText(t *testing.T) {
 		t,
 		testData.String,
 		string(data),
+		"value: %v",
 		nonzero,
 	)
 
@@ -264,6 +265,7 @@ func TestFloat64Pointer(t *testing.T) {
 		t,
 		testData.Ptr,
 		ptr,
+		"value: %v",
 		nonzero,
 	)
 

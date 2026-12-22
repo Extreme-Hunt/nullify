@@ -418,6 +418,7 @@ func TestTimeMarshalText(t *testing.T) {
 		t,
 		testData.String,
 		string(data),
+		"value: %v",
 		nonzero,
 	)
 
@@ -466,6 +467,7 @@ func TestTimePointer(t *testing.T) {
 		t,
 		testData.Ptr,
 		ptr,
+		"value: %v",
 		nonzero,
 	)
 

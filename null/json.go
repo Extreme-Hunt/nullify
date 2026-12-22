@@ -49,8 +49,8 @@ func (n *JSON) Marshal(data any) error {
 	switch v := data.(type) {
 	case string:
 		if v == ZeroString {
-			n.Bytes.value = ZeroBytes
-			n.Bytes.valid = false
+			n.value = ZeroBytes
+			n.valid = false
 
 			return nil
 		}
@@ -62,14 +62,14 @@ func (n *JSON) Marshal(data any) error {
 			return NewUnmarshalError(data, n, err)
 		}
 
-		n.Bytes.value = []byte(v)
-		n.Bytes.valid = true
+		n.value = []byte(v)
+		n.valid = true
 
 		return nil
 	case []byte:
 		if len(v) == 0 {
-			n.Bytes.value = ZeroBytes
-			n.Bytes.valid = false
+			n.value = ZeroBytes
+			n.valid = false
 
 			return nil
 		}
@@ -81,13 +81,13 @@ func (n *JSON) Marshal(data any) error {
 			return NewUnmarshalError(data, n, err)
 		}
 
-		n.Bytes.value = v
-		n.Bytes.valid = true
+		n.value = v
+		n.valid = true
 
 		return nil
 	case nil:
-		n.Bytes.value = ZeroBytes
-		n.Bytes.valid = false
+		n.value = ZeroBytes
+		n.valid = false
 
 		return nil
 	}
@@ -98,8 +98,8 @@ func (n *JSON) Marshal(data any) error {
 		return NewUnmarshalError(data, n, err)
 	}
 
-	n.Bytes.value = jsonBytes
-	n.Bytes.valid = true
+	n.value = jsonBytes
+	n.valid = true
 
 	return nil
 }
