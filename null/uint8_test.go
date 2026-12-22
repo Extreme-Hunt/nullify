@@ -246,6 +246,7 @@ func TestUint8MarshalText(t *testing.T) {
 		t,
 		testData.String,
 		string(data),
+		"value: %v",
 		nonzero,
 	)
 
@@ -276,6 +277,7 @@ func TestUint8Pointer(t *testing.T) {
 		t,
 		testData.Ptr,
 		ptr,
+		"value: %v",
 		nonzero,
 	)
 

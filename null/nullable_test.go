@@ -54,6 +54,7 @@ func TestNullableMarshalText(t *testing.T) {
 		t,
 		testData.String,
 		string(data),
+		"value: %v",
 		nonzeroJSON,
 	)
 
@@ -64,6 +65,7 @@ func TestNullableMarshalText(t *testing.T) {
 		t,
 		testData.String,
 		string(data),
+		"value: %v",
 		nonzeroStruct,
 	)
 
@@ -74,7 +76,8 @@ func TestNullableMarshalText(t *testing.T) {
 		t,
 		TrueString,
 		string(data),
-		nonzeroStruct,
+		"value: %v",
+		nonzeroBool,
 	)
 
 	node := &CircularReferenceNode{Value: 1}

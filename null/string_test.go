@@ -224,6 +224,7 @@ func TestStringMarshalText(t *testing.T) {
 		t,
 		testData.Value,
 		string(data),
+		"value: %v",
 		nonzero,
 	)
 
@@ -254,6 +255,7 @@ func TestStringPointer(t *testing.T) {
 		t,
 		testData.Ptr,
 		ptr,
+		"value: %v",
 		nonzero,
 	)
 

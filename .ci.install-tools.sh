@@ -13,7 +13,7 @@ main() {
     go mod tidy
 
     for tool in "${tools[@]}"; do
-        go install "$tool@latest"
+        go install "$tool"
     done
 
     printf "%s $(tput setaf 2)%s\n$(tput sgr0)" "✅" "Installed dependencies!"

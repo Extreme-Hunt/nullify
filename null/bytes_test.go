@@ -199,6 +199,7 @@ func TestBytesMarshalText(t *testing.T) {
 		t,
 		testData.String,
 		string(data),
+		"value: %v",
 		nonzero,
 	)
 
@@ -229,6 +230,7 @@ func TestBytesPointer(t *testing.T) {
 		t,
 		testData.Ptr,
 		ptr,
+		"value: %v",
 		nonzero,
 	)
 
